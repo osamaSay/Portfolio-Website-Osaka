@@ -1,0 +1,216 @@
+body {
+   font-family: "Open Sans", sans-serif;
+   overflow: hidden;
+}
+#sideBar {
+   position: fixed;
+   top: 40%;
+   left: 0;
+   z-index: 999;
+   display: flex;
+   align-items: flex-start;
+   white-space: nowrap;
+}
+#sideBar .side-box {
+   background-color: #ccc;
+   padding: 10px;
+   display: none;
+}
+#sideBar i {
+   background-color: #ff2054 ;
+   padding: 10px;
+   cursor: pointer;
+}
+#sideBar .box-color {
+   display: inline-block;
+   width: 30px;
+   height: 30px;
+   background-color: #09c;
+   cursor: pointer;
+}
+
+.lodaing {
+   position: fixed;
+   width: 100%;
+   height: 100%;
+   left: 0;
+   top: 0;
+   background-color: #333;
+   z-index: 9999;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.loader {
+   width: 48px;
+   height: 48px;
+   position: relative;
+ }
+ .loader::before , .loader::after{
+   content: '';
+   position: absolute;
+   left: 50%;
+   top: 50%;
+   transform: translate(-50% , -50%);
+   width: 48em;
+   height: 48em;
+   background-image:
+     radial-gradient(circle 10px, #FFF 100%, transparent 0),
+     radial-gradient(circle 10px, #FFF 100%, transparent 0),
+     radial-gradient(circle 10px, #FFF 100%, transparent 0),
+     radial-gradient(circle 10px, #FFF 100%, transparent 0),
+     radial-gradient(circle 10px, #FFF 100%, transparent 0),
+     radial-gradient(circle 10px, #FFF 100%, transparent 0),
+     radial-gradient(circle 10px, #FFF 100%, transparent 0),
+     radial-gradient(circle 10px, #FFF 100%, transparent 0);
+   background-position: 0em -18em, 0em 18em, 18em 0em, -18em 0em,
+                        13em -13em, -13em -13em, 13em 13em, -13em 13em;
+     background-repeat: no-repeat;
+   font-size: 0.5px;
+   border-radius: 50%;
+   animation: blast 1s ease-in infinite;
+ }
+ .loader::after {
+   font-size: 1px;
+   background: #fff;
+   animation: bounce 1s ease-in infinite;
+ }
+ 
+ @keyframes bounce {
+   0% , 100%{ font-size: 0.75px }
+   50% { font-size: 1.5px }
+ }
+ @keyframes blast {
+   0% , 40% {
+     font-size: 0.5px;
+   }
+   70% {
+     opacity: 1;
+     font-size: 4px;
+   }
+    100% {
+      font-size: 6px;
+     opacity: 0;
+   }
+ }
+.main-color {
+   color: #ff206e;
+}
+
+.bg-color {
+   background-color: #ff206e;
+}
+
+.navbar {
+   transition: background-color 1.5s, padding 1.5s;
+}
+
+.navbar .nav-link {
+   color: #fff;
+   font-weight: 200;
+}
+
+.navbar .navbar-brand {
+   color: #fff;
+}
+
+.navbar .nav-link.active {
+   color: #ff206e;
+   font-weight: 900;
+   position: relative;
+}
+.navbar .nav-link.active::after {
+   content: "";
+   width: 100%;
+   height: 2px;
+   background-color: #ff206e;
+   position: absolute;
+   top: 100%;
+   left: 0;
+}
+
+#home {
+   background: url("../images/bg.jpg") center;
+   background-size: cover;
+}
+
+#home .social i {
+   width: 40px;
+   height: 40px;
+   border: 1px solid #77777788;
+   border-radius: 50%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#about {
+   background: url("../images/light_dot.jpg");
+}
+
+.main-title .title {
+   position: relative;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   z-index: 1;
+   letter-spacing: 5px;
+}
+
+.main-title .title h2 {
+   font-size: 3rem;
+   font-weight: 900;
+}
+
+.main-title .title h3 {
+   font-size: 5rem;
+   font-weight: 900;
+   position: absolute;
+   color: #2222220f;
+   z-index: -1;
+}
+
+#services {
+   background: url("../images/dark_dot.jpg");
+}
+
+#services .main-title h2,
+#services .main-title p {
+   color: #fff;
+}
+
+#services .main-title h3 {
+   color: #ffffff67;
+}
+
+#services .box h3 {
+   position: relative;
+}
+
+#services .box h3::after {
+   content: "";
+   width: 50px;
+   height: 1px;
+   background-color: #ff206e;
+   position: absolute;
+   left: 50%;
+   top: 100%;
+   transform: translateX(-50%);
+   transition: 0.5s;
+}
+
+#services .box:hover h3:after {
+   width: 100px;
+}
+
+#testimonial .carousel-item img {
+   width: 100px;
+   transform: translateY(50%);
+}
+
+#testimonial .carousel-indicators button {
+   width: 60px !important;
+   height: 60px !important;
+   text-indent: 0;
+}
+
